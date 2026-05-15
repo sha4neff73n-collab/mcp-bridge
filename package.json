@@ -1,0 +1,5 @@
+{
+  "name": "mcp-bridge",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "express": "^4", "node-fetch": "^2" }
+}
